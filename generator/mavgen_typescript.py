@@ -31,6 +31,7 @@ def generate_enums(dir, enums):
         filename = e.name.replace('_', '-')
         filename = filename.lower()
         with open('{}/{}.ts'.format(dir, filename), "w", encoding='utf-8') as f:
+            f.write(mavtemplate.licence_header())
             f.write("export enum {} {{\n".format(camelcase(e.name)))
             for entry in e.entry:
                 f.write(
@@ -49,6 +50,7 @@ def generate_classes(dir, registry, msgs, xml):
         os.mkdir(dir)
 
     with open(registry, "w", encoding='utf-8') as registry_f:
+        registry_f.write(mavtemplate.licence_header())
         registry_f.write(f"import {{MAVLinkMessage}} from '{NODE_MAVLINK_PACKAGE}';\n")
         for m in msgs:
             filename = m.name.replace('_', '-')
@@ -62,6 +64,7 @@ def generate_classes(dir, registry, msgs, xml):
                 if xml.wire_protocol_version == '1.0':
                     raise Exception('WireProtocolException', 'Please use WireProtocol = 2.0 only.')
 
+                f.write(mavtemplate.licence_header())
                 f.write(f"import {{MAVLinkMessage}} from '{NODE_MAVLINK_PACKAGE}';\n")
                 f.write(f"import {{readInt64LE, readUInt64LE}} from '{NODE_MAVLINK_PACKAGE}';\n")
                 registry_f.write("import {{{}}} from './messages/{}';\n".format(camelcase(m.name), filename))
