@@ -1,1 +1,2 @@
 include dfindexer/dfindexer_cy.pyx
+include REUSE.toml
