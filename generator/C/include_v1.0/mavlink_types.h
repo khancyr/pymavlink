@@ -1,3 +1,11 @@
+/*
+ * SPDX-License-Identifier: MIT
+ * Copyright (C) the ArduPilot project
+ * Copyright (C) the MAVLink project
+ *
+ * Copied into the generator output by mavgen; see the exception for the
+ * generator output in pymavlink's COPYING.
+ */
 #ifndef MAVLINK_TYPES_H_
 #define MAVLINK_TYPES_H_
 

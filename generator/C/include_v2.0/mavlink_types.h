@@ -1,3 +1,11 @@
+/*
+ * SPDX-License-Identifier: MIT
+ * Copyright (C) the ArduPilot project
+ * Copyright (C) the MAVLink project
+ *
+ * Copied into the generator output by mavgen; see the exception for the
+ * generator output in pymavlink's COPYING.
+ */
 #pragma once
 
 // Visual Studio versions before 2010 don't have stdint.h, so we just error out.
