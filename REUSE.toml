@@ -1,0 +1,50 @@
+# Licence and copyright of the files of pymavlink, read by REUSE tools
+# (https://reuse.software/). COPYING describes the licences in words and
+# LICENSES/ holds their texts.
+#
+# A licence or copyright stated in a file itself takes precedence over
+# these annotations ("closest").
+
+version = 1
+
+# Files which state no licence: the LGPL version 3 or later, the licence
+# of pymavlink given in README.md and COPYING
+[[annotations]]
+path = "**"
+precedence = "closest"
+SPDX-FileCopyrightText = ["the ArduPilot project", "the MAVLink project"]
+SPDX-License-Identifier = "LGPL-3.0-or-later"
+
+# jspack, a modified copy of the npm package (see local_modules/README.md)
+[[annotations]]
+path = "generator/javascript/local_modules/jspack/**"
+precedence = "closest"
+SPDX-FileCopyrightText = "2008 Fair Oaks Labs, Inc."
+SPDX-License-Identifier = "BSD-3-Clause"
+
+# long.js, a modified copy of the npm package (see local_modules/README.md);
+# licence from its LICENSE and package.json, author from package.json
+[[annotations]]
+path = "generator/javascript/local_modules/long/**"
+precedence = "closest"
+SPDX-FileCopyrightText = "Daniel Wirtz <dcode@dcode.io>"
+SPDX-License-Identifier = "Apache-2.0"
+
+# copies of MAVLink message definitions used as test data: MIT, as stated
+# at https://mavlink.io/en/#license
+[[annotations]]
+path = [
+    "tests/snapshottests/resources/*.xml",
+    "generator/swift/Tests/MAVLinkTests/Testdata/*.xml",
+]
+precedence = "closest"
+SPDX-FileCopyrightText = ["the ArduPilot project", "the MAVLink project"]
+SPDX-License-Identifier = "MIT"
+
+# headers mavgen generated from a test definition in 2013, kept as test
+# data: generator output, MIT under the exception in COPYING
+[[annotations]]
+path = "generator/C/include_v1.0/test/*.h"
+precedence = "closest"
+SPDX-FileCopyrightText = ["the ArduPilot project", "the MAVLink project"]
+SPDX-License-Identifier = "MIT"
