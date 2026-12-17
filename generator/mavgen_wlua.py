@@ -797,6 +797,7 @@ def generate(basename, xml):
 
     print("Generating %s" % filename)
     outf = open(filename, "w", encoding='utf-8')
+    outf.write(mavtemplate.licence_header('--'))
     generate_preamble(outf)
     generate_msg_table(outf, msgs)
     generate_enum_table(outf, enums)
