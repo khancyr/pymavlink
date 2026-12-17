@@ -4,6 +4,7 @@ parse a MAVLink protocol XML file and generate a Ardupilot LUA mavlink module
 '''
 
 import os
+from . import mavtemplate
 
 def generate(basename, xml):
     '''generate complete python implemenation'''
@@ -44,10 +45,12 @@ def generate(basename, xml):
     module_root_rel = module_root_rel.strip('/')
     if module_root_rel != '':
         module_root_rel += '/'
+    outf.write(mavtemplate.licence_header('--'))
 
     # dump the actual symbol table
     for m in msgs:
         mavlink_msg_file = open("%s/mavlink_msg_%s.lua" % (basename, m.name), "w", encoding='utf-8')
+        mavlink_msg_file.write(mavtemplate.licence_header('--'))
         mavlink_msg_file.write("local %s = {}\n" % m.name)
         mavlink_msg_file.write("%s.id = %u\n" % (m.name, m.id))
         mavlink_msg_file.write("%s.crc_extra = %u\n" % (m.name, m.crc_extra))
