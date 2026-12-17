@@ -5,8 +5,9 @@
 # This is written to run with python3 only, and the tests it produces are for node / javascript
 # It is mavlink1 and mavlink2 and multi-type aware
 #
-# Copyright David 'Buzz' Bussenschutt July 2020
+# Copyright (C) 2020 David 'Buzz' Bussenschutt
 # Released under GNU GPL version 3 or later
+# SPDX-License-Identifier: GPL-3.0-or-later
 #
 #  to run:  cd test
 #            python3 make_tests.py > made_tests.js

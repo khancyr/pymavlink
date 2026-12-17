@@ -2,8 +2,9 @@
 """
 Parse a MAVLink protocol XML file and generate Swift implementation
 
-Copyright Max Odnovolyk 2015
+Copyright (C) 2015 Max Odnovolyk
 Released under GNU GPL version 3 or later
+SPDX-License-Identifier: GPL-3.0-or-later
 """
 import os
 from . import mavparse, mavtemplate

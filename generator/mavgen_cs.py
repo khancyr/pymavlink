@@ -2,8 +2,9 @@
 '''
 parse a MAVLink protocol XML file and generate a C# implementation
 
-Copyright Michael Oborne 2018
+Copyright (C) 2018 Michael Oborne
 Released under GNU GPL version 3 or later
+SPDX-License-Identifier: GPL-3.0-or-later
 '''
 
 import sys, textwrap, os, time, re

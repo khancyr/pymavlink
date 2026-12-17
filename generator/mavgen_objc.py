@@ -2,8 +2,9 @@
 '''
 parse a MAVLink protocol XML file and generate an Objective-C implementation
 
-Copyright John Boiles 2013
+Copyright (C) 2013 John Boiles
 Released under GNU GPL version 3 or later
+SPDX-License-Identifier: GPL-3.0-or-later
 '''
 import os
 from . import mavparse, mavtemplate

@@ -14,8 +14,9 @@ After doing this, Wireshark should be able to show details of MAVLink packets.
 
 ---
 
-Copyright Holger Steinhaus 2012
+Copyright (C) 2012 Holger Steinhaus
 Released under GNU GPL version 3 or later
+SPDX-License-Identifier: GPL-3.0-or-later
 '''
 
 import os

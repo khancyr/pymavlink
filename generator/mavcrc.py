@@ -1,8 +1,9 @@
 '''
 MAVLink CRC-16/MCRF4XX code
 
-Copyright Andrew Tridgell
+Copyright (C) Andrew Tridgell
 Released under GNU LGPL version 3 or later
+SPDX-License-Identifier: LGPL-3.0-or-later
 '''
 import sys
 

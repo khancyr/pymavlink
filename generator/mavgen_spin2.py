@@ -7,8 +7,9 @@
 """
 parse a MAVLink protocol XML file and generate a SPIN2 implementation
 
-Copyright Riley August 2025
+Copyright (C) 2025 Riley August
 Released under GNU GPL version 3 or later
+SPDX-License-Identifier: GPL-3.0-or-later
 """
 
 

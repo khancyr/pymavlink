@@ -2,8 +2,9 @@
 '''
 mavlink python parse functions
 
-Copyright Andrew Tridgell 2011
+Copyright (C) 2011 Andrew Tridgell
 Released under GNU GPL version 3 or later
+SPDX-License-Identifier: GPL-3.0-or-later
 '''
 
 import errno

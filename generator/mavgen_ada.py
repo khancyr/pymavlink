@@ -2,9 +2,10 @@
 '''
 parse a MAVLink protocol XML file and generate a python implementation
 
-Copyright Andrii Fil root.fi36@gmail.com 2022
+Copyright (C) 2022 Andrii Fil <root.fi36@gmail.com>
 Based on mavgen_python.py
 Released under GNU GPL version 3 or later
+SPDX-License-Identifier: GPL-3.0-or-later
 '''
 import io
 import re

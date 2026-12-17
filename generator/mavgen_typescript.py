@@ -2,8 +2,9 @@
 """
 parse a MAVLink protocol XML file and generate a Node.js typescript module implementation
 
-Based on original work Copyright Andrew Tridgell 2011
+Based on original work Copyright (C) 2011 Andrew Tridgell
 Released under GNU GPL version 3 or later
+SPDX-License-Identifier: GPL-3.0-or-later
 """
 import os
 import shutil
