@@ -3,6 +3,7 @@
 # parse and construct FlightGear NET FDM packets
 # Andrew Tridgell, November 2011
 # released under GNU GPL version 2 or later
+# SPDX-License-Identifier: GPL-2.0-or-later
 
 import struct, math
 

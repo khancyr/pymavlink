@@ -3,6 +3,7 @@
 """
 map a serial port to an outgoing TCP connection
 Released under GNU GPLv3 or later
+SPDX-License-Identifier: GPL-3.0-or-later
 """
 from argparse import ArgumentParser
 import errno

@@ -1,8 +1,9 @@
 '''
 module for loading/saving waypoints
 
-Copyright the ArduPilot Project
+Copyright (C) the ArduPilot Project
 Released under GNU LGPL version 3 or later
+SPDX-License-Identifier: LGPL-3.0-or-later
 '''
 
 import time, copy

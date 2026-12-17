@@ -5,8 +5,9 @@
 translate a MAVLink telemetry log (.tlog) file between incompatible versions
 of the protocol, mapping messages and fields by name between the two.
 
-Copyright Marek S. Łukasiewicz 2025
+Copyright (C) 2025 Marek S. Łukasiewicz
 Released under GNU GPL version 3 or later
+SPDX-License-Identifier: GPL-3.0-or-later
 '''
 
 from argparse import ArgumentParser

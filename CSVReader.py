@@ -2,8 +2,9 @@
 '''
 CSV log file reader
 
-Copyright Peter Barker 2020
+Copyright (C) 2020 Peter Barker
 Released under GNU GPL version 3 or later
+SPDX-License-Identifier: GPL-3.0-or-later
 
 Timestamp must be in first column, microseconds
 

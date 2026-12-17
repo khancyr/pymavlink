@@ -1,8 +1,9 @@
 '''
 mavlink python utility functions
 
-Copyright Andrew Tridgell 2011-2019
+Copyright (C) 2011-2019 Andrew Tridgell
 Released under GNU LGPL version 3 or later
+SPDX-License-Identifier: LGPL-3.0-or-later
 '''
 from __future__ import annotations
 

@@ -10,8 +10,9 @@ this is useful if
 hint:
 * you can use netcat/nc to do interesting redorection things with each end if you want to.
 
-Copyright Sept 2012 David "Buzz" Bussenschutt
+Copyright (C) 2012 David "Buzz" Bussenschutt
 Released under GNU GPL version 3 or later
+SPDX-License-Identifier: GPL-3.0-or-later
 '''
 import time
 

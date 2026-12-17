@@ -12,6 +12,7 @@ from .rotmat import Vector3, Matrix3
 __author__ = "Thomas Gubler"
 __copyright__ = "Copyright (C) 2014 Thomas Gubler"
 __license__ = "GNU Lesser General Public License v3"
+# SPDX-License-Identifier: LGPL-3.0-only
 __email__ = "thomasgubler@gmail.com"
 
 

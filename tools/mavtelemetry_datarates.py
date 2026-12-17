@@ -5,8 +5,9 @@ GUI to calculate telemetry data rate between vehicle and GCS
 Amilcar Lucas
 Karthik Desai
 
-Copyright IAV GmbH 2017
+Copyright (C) 2017 IAV GmbH
 Released under GNU GPL version 3 or later
+SPDX-License-Identifier: GPL-3.0-or-later
 '''
 
 ## Generate window for calculating the datasize
