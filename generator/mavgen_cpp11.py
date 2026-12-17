@@ -52,6 +52,7 @@ EType = collections.namedtuple('EType', ('type', 'max'))
 def generate_main_hpp(directory, xml):
     '''generate main header per XML file'''
     f = open(os.path.join(directory, xml.basename + ".hpp"), mode='w', encoding='utf-8')
+    f.write(mavtemplate.licence_header())
     t.write(f, '''
 /** @file
  *  @brief MAVLink comm protocol generated from ${basename}.xml
@@ -180,6 +181,7 @@ def generate_message_hpp(directory, m):
     else:
         m.WIP_TEST_GUARD_BEGIN = ''
     f = open(os.path.join(directory, 'mavlink_msg_%s.hpp' % m.name_lower), mode='w', encoding='utf-8')
+    f.write(mavtemplate.licence_header())
     t.write(f, '''
 // MESSAGE ${name} support class
 
@@ -253,6 +255,7 @@ ${{ordered_fields:        ${deserialize_code};${ser_whitespace}// offset: ${wire
 def generate_gtestsuite_hpp(directory, xml):
     '''generate gtestsuite.hpp per XML file'''
     f = open(os.path.join(directory, "gtestsuite.hpp"), mode='w', encoding='utf-8')
+    f.write(mavtemplate.licence_header())
     t.write(f, '''
 /** @file
  *  @brief MAVLink comm testsuite protocol generated from ${basename}.xml
