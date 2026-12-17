@@ -14,7 +14,7 @@ from pathlib import Path
 import math
 import shutil
 from operator import attrgetter
-from . import mavparse
+from . import mavparse, mavtemplate
 
 Mav = "MAVLink."
 v1 = Mav + "V1"
@@ -396,6 +396,7 @@ def create_dialect_spec(directory, file_prefix, ver, x, xml, header=None):
 
     # Create file
     spec = open(os.path.join(directory, file_prefix + dialect + ".ads"), "w", encoding='utf-8')
+    spec.write(mavtemplate.licence_header('--'))
     spec.write(GEN)
     if header: spec.write(header)
     spec.write("pragma Ada_2022;\n\n")
@@ -446,6 +447,7 @@ def create_types_spec(directory, file_prefix, ver, x, header=None):
 
     # Create file
     spec = open(os.path.join(directory, file_prefix + dialect + "-types.ads"), "w", encoding='utf-8')
+    spec.write(mavtemplate.licence_header('--'))
     spec.write(GEN)
     if header: spec.write(header)
     spec.write("pragma Ada_2022;\n\n")
@@ -457,6 +459,7 @@ def create_types_spec(directory, file_prefix, ver, x, header=None):
 # Create file for the message spec
 def create_message_pkg(x, f_name, p_name, ver, m, types_files, protocol, header=None):
     spec = open(f_name + ".ads", "w", encoding='utf-8')
+    spec.write(mavtemplate.licence_header('--'))
     spec.write(GEN)
     if header: spec.write(header)
     if m.deprecated:
@@ -484,6 +487,7 @@ def create_message_pkg(x, f_name, p_name, ver, m, types_files, protocol, header=
 # Create file for the message body
 def create_message_body(f_name, p_name):
     body = open(f_name + ".adb", "w", encoding='utf-8')
+    body.write(mavtemplate.licence_header('--'))
     body.write(GEN)
     body.write("package body %s is\n" % p_name)
     return body
@@ -1094,6 +1098,7 @@ def generate_test_project(directory, protocol):
     mavparse.mkdir_p(dir)
 
     f = open(os.path.join(dir, "test.gpr"), "w", encoding='utf-8')
+    f.write(mavtemplate.licence_header('--'))
     f.write("""with "../mavlink_%s.gpr";
 project Test is
 
@@ -1122,6 +1127,7 @@ def generate_test_v1(directory, xml, bitmasks):
     generate_test_project(directory, "v1")
 
     f = open(os.path.join(dir, "test.adb"), "w", encoding='utf-8')
+    f.write(mavtemplate.licence_header('--'))
     f.write("\npragma Warnings (Off); --  prevent `not used`\n")
     for x in xml:
         f.write("with %s.%s.Types;\n" % (v1, file_name(x).title()))
@@ -1482,6 +1488,7 @@ def generate_test_v2(directory, xml, bitmasks, protocol):
     generate_test_project(directory, protocol.lower())
 
     f = open(os.path.join(dir, "test.adb"), "w", encoding='utf-8')
+    f.write(mavtemplate.licence_header('--'))
 
     f.write("\npragma Warnings (Off); --  prevent `not used`\n")
     for x in xml:
@@ -2081,6 +2088,7 @@ def generate_v2(directory, xml):
                 f_name, p_name = get_pakage_name(x, m, directory, v2, "v2")
                 fc_name, pc_name = get_pakage_name(c, m, directory, v2, "v2")
                 spec = open(f_name + ".ads", "w", encoding='utf-8')
+                spec.write(mavtemplate.licence_header('--'))
                 spec.write(GEN)
                 if m.deprecated:
                     spec.write(get_deprecated(m.deprecated, 0))
