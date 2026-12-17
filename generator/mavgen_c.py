@@ -15,6 +15,7 @@ t = mavtemplate.MAVTemplate()
 def generate_version_h(directory, xml):
     '''generate version.h'''
     f = open(os.path.join(directory, "version.h"), mode='w', encoding='utf-8')
+    f.write(mavtemplate.licence_header())
     t.write(f,'''
 /** @file
  *  @brief MAVLink comm protocol built from ${basename}.xml
@@ -36,6 +37,7 @@ def generate_version_h(directory, xml):
 def generate_mavlink_h(directory, xml):
     '''generate mavlink.h'''
     f = open(os.path.join(directory, "mavlink.h"), mode='w', encoding='utf-8')
+    f.write(mavtemplate.licence_header())
     t.write(f,'''
 /** @file
  *  @brief MAVLink comm protocol built from ${basename}.xml
@@ -77,6 +79,7 @@ def generate_mavlink_h(directory, xml):
 def generate_main_h(directory, xml):
     '''generate main header per XML file'''
     f = open(os.path.join(directory, xml.basename + ".h"), mode='w', encoding='utf-8')
+    f.write(mavtemplate.licence_header())
     t.write(f, '''
 /** @file
  *  @brief MAVLink comm protocol generated from ${basename}.xml
@@ -198,6 +201,7 @@ def generate_message_h(directory, m):
     else:
         m.TESTSUITE_CALL_GUARD_END = '}\n'
     f = open(os.path.join(directory, 'mavlink_msg_%s.h' % m.name_lower), mode='w', encoding='utf-8')
+    f.write(mavtemplate.licence_header())
     t.write(f, '''
 #pragma once
 // MESSAGE ${name} PACKING
@@ -495,6 +499,7 @@ ${decode_aligned}
 def generate_testsuite_h(directory, xml):
     '''generate testsuite.h per XML file'''
     f = open(os.path.join(directory, "testsuite.h"), mode='w', encoding='utf-8')
+    f.write(mavtemplate.licence_header())
     t.write(f, '''
 /** @file
  *    @brief MAVLink comm protocol testsuite generated from ${basename}.xml
